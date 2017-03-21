@@ -9,15 +9,15 @@ This CLI allows you to quickly send, monitor and test OSC based systems. Fire up
 
 Follow the steps and enter an **Address** and **Port**. All servers automatically log the messages they receive.
 
-    **local@ian~$** start server
+    $ start server
     Name: local server
     Address: localhost
     Port: 3333
     local server started on: localhost:3333
-    local@ian~$ send message
+    $ send message
     Message:/test/osc
     Argument:400
     Address: localhost
     Port: 3333
     OSC Server started on: localhost:3333
-    local@ian~$ [ '/test/osc', '400' ]
+    $ [ '/test/osc', '400' ]
