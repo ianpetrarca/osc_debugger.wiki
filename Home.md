@@ -8,9 +8,8 @@ This CLI allows you to quickly send, monitor and test OSC based systems. Fire up
     start server 
 
 Follow the steps and enter an **Address** and **Port**. All servers automatically log the messages they receive.
- 
-    ian:OSC_Debugger ianpetrarca$ node .
-    local@ian~$ start server
+
+    **local@ian~$** start server
     Name: local server
     Address: localhost
     Port: 3333
